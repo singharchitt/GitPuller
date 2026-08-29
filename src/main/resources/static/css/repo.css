@@ -1,0 +1,97 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #1e1e1e;
+    color: #f0f0f0;
+    padding: 20px;
+    margin: 0;
+}
+
+h2 {
+    color: #a2d18c;
+    font-weight: bold;
+    text-shadow: 1px 1px 2px #000;
+
+    /*render h2 which will show the current path as `code blocks`*/
+    font-family: 'Courier New', Courier, monospace;
+    padding: 6px 12px;
+    border-radius: 6px;
+    text-align: center;
+    margin: 0 auto 25px auto;
+}
+
+ul.repo-list {
+    list-style: none;
+    padding: 0;
+    margin: 0 auto;
+    max-width: 600px;
+}
+
+ul.repo-list li {
+    background: #2b2b2b;
+    margin: 6px 0;
+    padding: 12px 16px;
+    border-left: 5px solid #6abf69;
+    border-radius: 6px;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.5);
+    display: flex;
+    align-items: center;
+    transition: background 0.2s, transform 0.1s;
+    cursor: pointer;
+}
+
+ul.repo-list li:hover {
+    background: #3a3a3a;
+    transform: translateX(3px) scale(1.03);
+}
+
+.file-link {
+    color: #9fe39f;
+    text-decoration: none;
+    font-weight: 500;
+    flex: 1;
+}
+
+.file-link:hover {
+    text-decoration: underline;
+    color: #c0ffc0;
+}
+
+.icon {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.dir .icon {
+    color: #f0ff8c;
+}
+
+.file .icon {
+    color: #8cff8c;
+}
+
+.error {
+    color: #ff6b6b;
+    margin-top: 20px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.button {
+    display: block;
+    margin: 1.25rem auto 0;
+    justify-content: center;
+    background: #6abf69;
+    color: #1e1e1e;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 6px;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background 0.2s, transform 0.1s;
+}
+
+.button:hover {
+    background: #9fe39f;
+    transform: translateY(-2px);
+}

@@ -1,0 +1,12 @@
+server:
+  port: 4000
+
+gitpuller:
+  token: ${GITHUB_TOKEN}
+  temp_path: /tmp/test/
+
+spring:
+  mvc:
+    view:
+      prefix: WEB-INF/jsp/
+      suffix: .jsp
